@@ -268,3 +268,261 @@
 [2026-06-18T15:38:22.330Z] INFO  [Installer] Checking Jolli Memory status
 [2026-06-18T15:38:22.354Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
 [2026-06-18T15:38:22.712Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:51:49.958Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-06-18T15:51:50.037Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-06-18T15:51:50.602Z] INFO  [PostCommitHook] Detected operation: commit
+[2026-06-18T15:51:50.687Z] INFO  [PostCommitHook] Enqueued: type=commit hash=f496e02d
+[2026-06-18T15:51:50.688Z] INFO  [QueueWorker] Launching background worker
+[2026-06-18T15:51:50.701Z] INFO  [QueueWorker] Background worker spawned (PID: 23400)
+[2026-06-18T15:51:50.832Z] INFO  [QueueWorker] === Queue worker started === node=20.9.0 kind=vscode-plugin source=antigravity-ide pkgVer=0.99.3 cliVer=0.99.3 dist=c:\Users\narut\.antigravity-ide\extensions\jolli.jollimemory-vscode-0.99.3-universal\dist
+[2026-06-18T15:51:50.843Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:51:50.961Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:51:50.970Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=563d3e2b
+[2026-06-18T15:51:51.038Z] INFO  [GitOps] Commit 563d3e2b: update
+[2026-06-18T15:51:51.039Z] INFO  [QueueWorker] Commit: 563d3e2b - update (66ms)
+[2026-06-18T15:51:51.049Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:51.049Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:51.049Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:51.094Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:51:51.302Z] INFO  [QueueWorker] Git diff: 1 files changed, +7 -0 (207ms)
+[2026-06-18T15:51:51.304Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:51:51.305Z] INFO  [Summarizer] Generating summary for commit 563d3e2b
+[2026-06-18T15:51:51.305Z] INFO  [Summarizer] Context: transcript=0, files=1, lines=7+0
+[2026-06-18T15:51:51.305Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:51:53.320Z] INFO  [Summarizer] Generating summary for commit 563d3e2b
+[2026-06-18T15:51:53.320Z] INFO  [Summarizer] Context: transcript=0, files=1, lines=7+0
+[2026-06-18T15:51:53.321Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:51:53.321Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit 563d3e2b
+[2026-06-18T15:51:53.321Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:51:53.321Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:51:53.322Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:51:53.322Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:51:53.323Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:51:53.323Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:51:53.323Z] INFO  [QueueWorker] Summary built for 563d3e2b: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:51:53.413Z] WARN  [SummaryStore] loadIndex: index.json unreadable from $d (fresh repo or backend read failed)
+[2026-06-18T15:51:53.554Z] INFO  [GitOps] Creating orphan branch 'jollimemory/summaries/v3' using plumbing commands
+[2026-06-18T15:51:53.777Z] INFO  [GitOps] Orphan branch 'jollimemory/summaries/v3' created successfully
+[2026-06-18T15:51:54.002Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:51:54.013Z] INFO  [MetadataManager] Branch mapping created: main → main
+[2026-06-18T15:51:54.067Z] INFO  [MetadataManager] Manifest updated: main/update-563d3e2b.md (commit)
+[2026-06-18T15:51:54.067Z] INFO  [FolderStorage] Markdown generated: main/update-563d3e2b.md
+[2026-06-18T15:51:54.070Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for 563d3e2b: update)
+[2026-06-18T15:51:54.070Z] INFO  [SummaryStore] Summary stored successfully for commit 563d3e2b
+[2026-06-18T15:51:54.074Z] INFO  [QueueWorker] Summary stored successfully for commit 563d3e2b (750ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:51:54.074Z] INFO  [QueueWorker] === Pipeline completed in 3.1s ===
+[2026-06-18T15:51:54.074Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:51:54.140Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=75784085
+[2026-06-18T15:51:54.195Z] INFO  [GitOps] Commit 75784085: feat: add complete PHP + MySQL backend for Hostinger Shared 
+[2026-06-18T15:51:54.195Z] INFO  [QueueWorker] Commit: 75784085 - feat: add complete PHP + MySQL backend for Hostinger Shared Hosting (54ms)
+[2026-06-18T15:51:54.198Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:54.198Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:54.198Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:54.213Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:51:54.434Z] INFO  [QueueWorker] Git diff: 9 files changed, +1106 -0 (221ms)
+[2026-06-18T15:51:54.434Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:51:54.434Z] INFO  [Summarizer] Generating summary for commit 75784085
+[2026-06-18T15:51:54.434Z] INFO  [Summarizer] Context: transcript=0, files=9, lines=1106+0
+[2026-06-18T15:51:54.435Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:51:56.438Z] INFO  [Summarizer] Generating summary for commit 75784085
+[2026-06-18T15:51:56.438Z] INFO  [Summarizer] Context: transcript=0, files=9, lines=1106+0
+[2026-06-18T15:51:56.439Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:51:56.439Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit 75784085
+[2026-06-18T15:51:56.439Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:51:56.440Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:51:56.440Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:51:56.440Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:51:56.440Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:51:56.441Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:51:56.441Z] INFO  [QueueWorker] Summary built for 75784085: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:51:57.074Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:51:57.082Z] INFO  [MetadataManager] Manifest updated: main/feat-add-complete-php-mysql-backend-for-hostinger-75784085.md (commit)
+[2026-06-18T15:51:57.082Z] INFO  [FolderStorage] Markdown generated: main/feat-add-complete-php-mysql-backend-for-hostinger-75784085.md
+[2026-06-18T15:51:57.088Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for 75784085: feat: add complete PHP + MySQL backend for Hosting)
+[2026-06-18T15:51:57.089Z] INFO  [SummaryStore] Summary stored successfully for commit 75784085
+[2026-06-18T15:51:57.091Z] INFO  [QueueWorker] Summary stored successfully for commit 75784085 (650ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:51:57.091Z] INFO  [QueueWorker] === Pipeline completed in 3.0s ===
+[2026-06-18T15:51:57.091Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:51:57.131Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=c0d0eece
+[2026-06-18T15:51:57.182Z] INFO  [GitOps] Commit c0d0eece: cleanup: remove unused Node.js and Vercel files
+[2026-06-18T15:51:57.182Z] INFO  [QueueWorker] Commit: c0d0eece - cleanup: remove unused Node.js and Vercel files (51ms)
+[2026-06-18T15:51:57.186Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:57.186Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:57.186Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:51:57.222Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:51:57.433Z] INFO  [QueueWorker] Git diff: 6 files changed, +0 -1502 (210ms)
+[2026-06-18T15:51:57.434Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:51:57.434Z] INFO  [Summarizer] Generating summary for commit c0d0eece
+[2026-06-18T15:51:57.434Z] INFO  [Summarizer] Context: transcript=0, files=6, lines=0+1502
+[2026-06-18T15:51:57.435Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:51:59.438Z] INFO  [Summarizer] Generating summary for commit c0d0eece
+[2026-06-18T15:51:59.438Z] INFO  [Summarizer] Context: transcript=0, files=6, lines=0+1502
+[2026-06-18T15:51:59.439Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:51:59.439Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit c0d0eece
+[2026-06-18T15:51:59.439Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:51:59.440Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:51:59.440Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:51:59.440Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:51:59.440Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:51:59.441Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:51:59.441Z] INFO  [QueueWorker] Summary built for c0d0eece: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:51:59.938Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:51:59.944Z] INFO  [MetadataManager] Manifest updated: main/cleanup-remove-unused-nodejs-and-vercel-files-c0d0eece.md (commit)
+[2026-06-18T15:51:59.944Z] INFO  [FolderStorage] Markdown generated: main/cleanup-remove-unused-nodejs-and-vercel-files-c0d0eece.md
+[2026-06-18T15:51:59.948Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for c0d0eece: cleanup: remove unused Node.js and Vercel files)
+[2026-06-18T15:51:59.948Z] INFO  [SummaryStore] Summary stored successfully for commit c0d0eece
+[2026-06-18T15:51:59.951Z] INFO  [QueueWorker] Summary stored successfully for commit c0d0eece (510ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:51:59.951Z] INFO  [QueueWorker] === Pipeline completed in 2.8s ===
+[2026-06-18T15:51:59.951Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:52:00.000Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=51bb62b7
+[2026-06-18T15:52:00.051Z] INFO  [GitOps] Commit 51bb62b7: update
+[2026-06-18T15:52:00.051Z] INFO  [QueueWorker] Commit: 51bb62b7 - update (50ms)
+[2026-06-18T15:52:00.053Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:00.053Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:00.053Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:00.061Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:52:00.215Z] INFO  [QueueWorker] Git diff: 4 files changed, +217 -130 (154ms)
+[2026-06-18T15:52:00.216Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:52:00.217Z] INFO  [Summarizer] Generating summary for commit 51bb62b7
+[2026-06-18T15:52:00.217Z] INFO  [Summarizer] Context: transcript=0, files=4, lines=217+130
+[2026-06-18T15:52:00.217Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:52:02.217Z] INFO  [Summarizer] Generating summary for commit 51bb62b7
+[2026-06-18T15:52:02.217Z] INFO  [Summarizer] Context: transcript=0, files=4, lines=217+130
+[2026-06-18T15:52:02.217Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:52:02.218Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit 51bb62b7
+[2026-06-18T15:52:02.218Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:52:02.219Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:52:02.219Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:52:02.220Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:52:02.220Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:52:02.221Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:52:02.221Z] INFO  [QueueWorker] Summary built for 51bb62b7: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:52:02.797Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:52:02.821Z] INFO  [MetadataManager] Manifest updated: main/update-51bb62b7.md (commit)
+[2026-06-18T15:52:02.821Z] INFO  [FolderStorage] Markdown generated: main/update-51bb62b7.md
+[2026-06-18T15:52:02.834Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for 51bb62b7: update)
+[2026-06-18T15:52:02.835Z] INFO  [SummaryStore] Summary stored successfully for commit 51bb62b7
+[2026-06-18T15:52:02.840Z] INFO  [QueueWorker] Summary stored successfully for commit 51bb62b7 (619ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:52:02.841Z] INFO  [QueueWorker] === Pipeline completed in 2.8s ===
+[2026-06-18T15:52:02.841Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:52:02.915Z] INFO  [QueueWorker] Processing queue entry: type=rebase-pick hash=97364bb7
+[2026-06-18T15:52:03.023Z] INFO  [GitOps] Commit 97364bb7: update
+[2026-06-18T15:52:03.026Z] INFO  [SummaryStore] Migrating summary 1:1: 51bb62b7 → 97364bb7
+[2026-06-18T15:52:03.668Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:52:03.688Z] INFO  [MetadataManager] Manifest updated: main/update-97364bb7.md (commit)
+[2026-06-18T15:52:03.688Z] INFO  [FolderStorage] Markdown generated: main/update-97364bb7.md
+[2026-06-18T15:52:03.698Z] INFO  [FolderStorage] Cleaned up superseded MD: main/update-51bb62b7.md
+[2026-06-18T15:52:03.706Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Migrate summary 51bb62b7 → 97364bb7)
+[2026-06-18T15:52:03.706Z] INFO  [SummaryStore] Summary migrated: 51bb62b7 → 97364bb7
+[2026-06-18T15:52:03.711Z] INFO  [QueueWorker] Rebase-pick: migrated 51bb62b7 → 97364bb7
+[2026-06-18T15:52:03.769Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=0e2051ea
+[2026-06-18T15:52:03.827Z] INFO  [GitOps] Commit 0e2051ea: security: hide admin credentials from frontend, verify login
+[2026-06-18T15:52:03.827Z] INFO  [QueueWorker] Commit: 0e2051ea - security: hide admin credentials from frontend, verify login server-side via api/login.php (57ms)
+[2026-06-18T15:52:03.831Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:03.831Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:03.831Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:03.865Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:52:04.084Z] INFO  [QueueWorker] Git diff: 5 files changed, +146 -108 (219ms)
+[2026-06-18T15:52:04.085Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:52:04.085Z] INFO  [Summarizer] Generating summary for commit 0e2051ea
+[2026-06-18T15:52:04.085Z] INFO  [Summarizer] Context: transcript=0, files=5, lines=146+108
+[2026-06-18T15:52:04.085Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:52:06.093Z] INFO  [Summarizer] Generating summary for commit 0e2051ea
+[2026-06-18T15:52:06.093Z] INFO  [Summarizer] Context: transcript=0, files=5, lines=146+108
+[2026-06-18T15:52:06.093Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:52:06.094Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit 0e2051ea
+[2026-06-18T15:52:06.094Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:52:06.095Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:52:06.095Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:52:06.095Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:52:06.095Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:52:06.096Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:52:06.096Z] INFO  [QueueWorker] Summary built for 0e2051ea: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:52:06.678Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:52:06.697Z] INFO  [MetadataManager] Manifest updated: main/security-hide-admin-credentials-from-frontend-veri-0e2051ea.md (commit)
+[2026-06-18T15:52:06.697Z] INFO  [FolderStorage] Markdown generated: main/security-hide-admin-credentials-from-frontend-veri-0e2051ea.md
+[2026-06-18T15:52:06.706Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for 0e2051ea: security: hide admin credentials from frontend, ve)
+[2026-06-18T15:52:06.706Z] INFO  [SummaryStore] Summary stored successfully for commit 0e2051ea
+[2026-06-18T15:52:06.711Z] INFO  [QueueWorker] Summary stored successfully for commit 0e2051ea (615ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:52:06.711Z] INFO  [QueueWorker] === Pipeline completed in 2.9s ===
+[2026-06-18T15:52:06.711Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:52:06.792Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=812c0769
+[2026-06-18T15:52:06.844Z] INFO  [GitOps] Commit 812c0769: update
+[2026-06-18T15:52:06.845Z] INFO  [QueueWorker] Commit: 812c0769 - update (52ms)
+[2026-06-18T15:52:06.849Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:06.849Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:06.849Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:06.887Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:52:07.088Z] INFO  [QueueWorker] Git diff: 7 files changed, +164 -0 (201ms)
+[2026-06-18T15:52:07.089Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:52:07.089Z] INFO  [Summarizer] Generating summary for commit 812c0769
+[2026-06-18T15:52:07.089Z] INFO  [Summarizer] Context: transcript=0, files=7, lines=164+0
+[2026-06-18T15:52:07.090Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:52:09.093Z] INFO  [Summarizer] Generating summary for commit 812c0769
+[2026-06-18T15:52:09.093Z] INFO  [Summarizer] Context: transcript=0, files=7, lines=164+0
+[2026-06-18T15:52:09.093Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:52:09.093Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit 812c0769
+[2026-06-18T15:52:09.093Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:52:09.094Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:52:09.094Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:52:09.095Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:52:09.095Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:52:09.095Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:52:09.095Z] INFO  [QueueWorker] Summary built for 812c0769: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:52:09.691Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:52:09.705Z] INFO  [MetadataManager] Manifest updated: main/update-812c0769.md (commit)
+[2026-06-18T15:52:09.705Z] INFO  [FolderStorage] Markdown generated: main/update-812c0769.md
+[2026-06-18T15:52:09.714Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for 812c0769: update)
+[2026-06-18T15:52:09.715Z] INFO  [SummaryStore] Summary stored successfully for commit 812c0769
+[2026-06-18T15:52:09.720Z] INFO  [QueueWorker] Summary stored successfully for commit 812c0769 (624ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:52:09.720Z] INFO  [QueueWorker] === Pipeline completed in 2.9s ===
+[2026-06-18T15:52:09.720Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:52:09.781Z] INFO  [QueueWorker] Processing queue entry: type=commit hash=f496e02d
+[2026-06-18T15:52:09.865Z] INFO  [GitOps] Commit f496e02d: update
+[2026-06-18T15:52:09.865Z] INFO  [QueueWorker] Commit: f496e02d - update (83ms)
+[2026-06-18T15:52:09.868Z] INFO  [OpenCodeDiscoverer] OpenCode support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:09.868Z] INFO  [CursorDetector] Cursor support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:09.868Z] INFO  [CopilotDetector] Copilot CLI support disabled: this runtime is Node 20.9.0, requires 22.5+ for built-in SQLite
+[2026-06-18T15:52:09.898Z] INFO  [QueueWorker] No active sessions found — will infer topics from diff if available
+[2026-06-18T15:52:10.057Z] INFO  [QueueWorker] Git diff: 10 files changed, +486 -273 (159ms)
+[2026-06-18T15:52:10.058Z] INFO  [QueueWorker] Prompt blocks: plans=0 notes=0 references=0
+[2026-06-18T15:52:10.058Z] INFO  [Summarizer] Generating summary for commit f496e02d
+[2026-06-18T15:52:10.058Z] INFO  [Summarizer] Context: transcript=0, files=10, lines=486+273
+[2026-06-18T15:52:10.059Z] WARN  [QueueWorker] First API attempt failed: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).. Retrying in 2000ms...
+[2026-06-18T15:52:12.062Z] INFO  [Summarizer] Generating summary for commit f496e02d
+[2026-06-18T15:52:12.062Z] INFO  [Summarizer] Context: transcript=0, files=10, lines=486+273
+[2026-06-18T15:52:12.062Z] ERROR [QueueWorker] API call failed after retry: No LLM provider available. Set an Anthropic API key (ANTHROPIC_API_KEY) or configure a Jolli Space API key (jolliApiKey).
+[2026-06-18T15:52:12.063Z] WARN  [QueueWorker] Saving summary with empty topics + summaryError marker for commit f496e02d
+[2026-06-18T15:52:12.063Z] INFO  [QueueWorker] API summary generated (2.0s)
+[2026-06-18T15:52:12.063Z] INFO  [QueueWorker] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-06-18T15:52:12.064Z] INFO  [QueueWorker] Plan association: detected 0 slug(s) from transcripts: []
+[2026-06-18T15:52:12.064Z] INFO  [QueueWorker] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-06-18T15:52:12.064Z] INFO  [QueueWorker] Note association: detected 0 note(s): []
+[2026-06-18T15:52:12.065Z] INFO  [QueueWorker] Reference association: detected 0 ref(s) for branch main
+[2026-06-18T15:52:12.065Z] INFO  [QueueWorker] Summary built for f496e02d: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-06-18T15:52:12.783Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-06-18T15:52:12.805Z] INFO  [MetadataManager] Manifest updated: main/update-f496e02d.md (commit)
+[2026-06-18T15:52:12.806Z] INFO  [FolderStorage] Markdown generated: main/update-f496e02d.md
+[2026-06-18T15:52:12.814Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for f496e02d: update)
+[2026-06-18T15:52:12.814Z] INFO  [SummaryStore] Summary stored successfully for commit f496e02d
+[2026-06-18T15:52:12.819Z] INFO  [QueueWorker] Summary stored successfully for commit f496e02d (754ms, 0 plans, 0 notes, 0 references)
+[2026-06-18T15:52:12.819Z] INFO  [QueueWorker] === Pipeline completed in 3.0s ===
+[2026-06-18T15:52:12.819Z] INFO  [QueueWorker] === Summary content (0 topics) ===
+[2026-06-18T15:52:12.869Z] INFO  [QueueWorker] Processed 8 queue entries
+[2026-06-18T15:52:12.877Z] INFO  [SessionTracker] Enqueued queue operation: type=ingest tag=ingest file=1781797932872-00000001-58a1480f-ingest.json
+[2026-06-18T15:52:12.885Z] INFO  [QueueWorker] === Queue worker finished ===
+[2026-06-18T15:52:12.886Z] INFO  [QueueWorker] Queue has 1 remaining entries — spawning chain worker
+[2026-06-18T15:52:12.887Z] INFO  [QueueWorker] Launching background worker
+[2026-06-18T15:52:12.895Z] INFO  [QueueWorker] Background worker spawned (PID: 31864)
+[2026-06-18T15:52:13.067Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-18T15:52:13.078Z] INFO  [QueueWorker] === Queue worker started === node=20.9.0 kind=vscode-plugin source=antigravity-ide pkgVer=0.99.3 cliVer=0.99.3 dist=c:\Users\narut\.antigravity-ide\extensions\jolli.jollimemory-vscode-0.99.3-universal\dist
+[2026-06-18T15:52:13.068Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-18T15:52:13.068Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-18T15:52:13.149Z] INFO  [OpenCodeTranscriptReader] Read OpenCode session ses_128c: 11 new messages, 2 entries extracted (index 0→11)
+[2026-06-18T15:52:13.175Z] INFO  [OpenCodeTranscriptReader] Read OpenCode session ses_128c: 11 new messages, 2 entries extracted (index 0→11)
+[2026-06-18T15:52:13.093Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:52:13.214Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:52:13.226Z] INFO  [QueueWorker] Processing queue entry: type=ingest triggeredBy=post-commit
+[2026-06-18T15:52:13.230Z] INFO  [QueueWorker] No API key configured — skipping ingest (post-commit)
+[2026-06-18T15:52:13.239Z] INFO  [QueueWorker] Processed 1 queue entries
+[2026-06-18T15:52:13.242Z] INFO  [QueueWorker] === Queue worker finished ===
