@@ -117,3 +117,154 @@
 [2026-06-16T22:12:00.553Z] INFO  [PostCommitHook] Enqueued: type=commit hash=0e2051ea
 [2026-06-16T22:12:00.553Z] INFO  [QueueWorker] Launching background worker
 [2026-06-16T22:12:00.557Z] INFO  [QueueWorker] Background worker spawned (PID: 11908)
+[2026-06-16T22:18:58.880Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-06-16T22:18:58.916Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-06-16T22:18:59.271Z] INFO  [PostCommitHook] Detected operation: commit
+[2026-06-16T22:18:59.323Z] INFO  [PostCommitHook] Enqueued: type=commit hash=812c0769
+[2026-06-16T22:18:59.323Z] INFO  [QueueWorker] Launching background worker
+[2026-06-16T22:18:59.327Z] INFO  [QueueWorker] Background worker spawned (PID: 12756)
+[2026-06-17T19:56:28.113Z] INFO  [deactivate] Jolli Memory extension deactivating
+[2026-06-17T20:05:26.595Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"c:\\Users\\narut\\OneDrive\\Desktop\\WELL-HEALTH11222-main","extensionPath":"c:\\Users\\narut\\.antigravity-ide\\extensions\\jolli.jollimemory-vscode-0.99.3-universal"}
+[2026-06-17T20:05:26.842Z] INFO  [initialLoad] Loading all panels
+[2026-06-17T20:05:26.851Z] INFO  [bridge] Own dist-paths/antigravity-ide missing, stale, or pointing elsewhere — re-enabling
+[2026-06-17T20:05:26.852Z] INFO  [bridge] enable() called
+[2026-06-17T20:05:26.852Z] INFO  [Installer] Installing Jolli Memory hooks
+[2026-06-17T20:05:26.950Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-17T20:05:26.950Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-17T20:05:26.951Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-17T20:05:26.951Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:05:27.162Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:05:27.168Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:27.930Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Pf (fresh repo or backend read failed)
+[2026-06-17T20:05:29.798Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:05:29.975Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:05:30.091Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to C:\Users\narut\.jolli\jollimemory
+[2026-06-17T20:05:30.096Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:05:30.224Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:05:30.325Z] INFO  [DistPathWriter] Wrote dist-paths/antigravity-ide (version=0.99.3, distDir=c:\Users\narut\.antigravity-ide\extensions\jolli.jollimemory-vscode-0.99.3-universal\dist)
+[2026-06-17T20:05:30.546Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"1ddddb6d","author":"mohamed1ismail"}
+[2026-06-17T20:05:30.709Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-06-17T20:05:30.709Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-06-17T20:05:30.986Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-06-17T20:05:30.992Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:31.000Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-17T20:05:31.000Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-17T20:05:31.000Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-17T20:05:31.011Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:31.012Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-17T20:05:31.013Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-17T20:05:31.013Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-17T20:05:31.030Z] INFO  [SkillInstaller] Wrote SKILL.md (version 0.99.3) to C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.claude\skills\jolli-recall\SKILL.md
+[2026-06-17T20:05:31.045Z] INFO  [SkillInstaller] Wrote SKILL.md (version 0.99.3) to C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.claude\skills\jolli-search\SKILL.md
+[2026-06-17T20:05:31.049Z] INFO  [SkillInstaller] Wrote SKILL.md (version 0.99.3) to C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.agents\skills\jolli-recall\SKILL.md
+[2026-06-17T20:05:31.051Z] INFO  [SkillInstaller] Wrote SKILL.md (version 0.99.3) to C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.agents\skills\jolli-search\SKILL.md
+[2026-06-17T20:05:31.115Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-17T20:05:31.212Z] INFO  [GitExclude] Updated C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.git\info\exclude with 5 Jolli skill exclude paths
+[2026-06-17T20:05:31.316Z] INFO  [McpRegistration] Registered MCP server in C:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main\.mcp.json
+[2026-06-17T20:05:31.333Z] INFO  [GitHookInstaller] Git post-merge hook installed
+[2026-06-17T20:05:31.356Z] INFO  [GeminiHookInstaller] Gemini AfterAgent hook installed
+[2026-06-17T20:05:31.381Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-06-17T20:05:31.381Z] INFO  [Installer] Installation complete
+[2026-06-17T20:05:31.381Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:31.778Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-17T20:05:32.271Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.281Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.282Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-06-17T20:05:32.282Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:32.287Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.303Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.304Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:32.576Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.587Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:05:32.588Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:05:32.839Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:07:54.992Z] INFO  [deactivate] Jolli Memory extension deactivating
+[2026-06-17T20:08:03.121Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"c:\\Users\\narut\\OneDrive\\Desktop\\WELL-HEALTH11222-main","extensionPath":"c:\\Users\\narut\\.antigravity-ide\\extensions\\jolli.jollimemory-vscode-0.99.3-universal"}
+[2026-06-17T20:08:04.478Z] INFO  [initialLoad] Loading all panels
+[2026-06-17T20:08:04.889Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:08:05.295Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:08:05.296Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:08:05.305Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:08:05.310Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-17T20:08:05.311Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-17T20:08:05.311Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-17T20:08:07.882Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Pf (fresh repo or backend read failed)
+[2026-06-17T20:08:09.769Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:08:10.189Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:08:10.766Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"1ddddb6d","author":"mohamed1ismail"}
+[2026-06-17T20:08:11.826Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-17T20:08:12.344Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-17T20:08:12.896Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-06-17T20:08:15.835Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-06-17T20:08:15.835Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-06-17T20:08:16.326Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-17T20:08:20.427Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-17T20:08:21.720Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:08:21.722Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:08:21.837Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:08:21.839Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-06-17T20:08:21.839Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:08:22.836Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:08:22.838Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-17T20:08:23.309Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:08:25.590Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-17T20:44:27.673Z] INFO  [deactivate] Jolli Memory extension deactivating
+[2026-06-18T15:36:07.539Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"c:\\Users\\narut\\OneDrive\\Desktop\\WELL-HEALTH11222-main","extensionPath":"c:\\Users\\narut\\.antigravity-ide\\extensions\\jolli.jollimemory-vscode-0.99.3-universal"}
+[2026-06-18T15:36:07.864Z] INFO  [initialLoad] Loading all panels
+[2026-06-18T15:36:07.988Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:36:08.260Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:36:08.261Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:36:08.268Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:36:08.272Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-18T15:36:08.272Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-18T15:36:08.272Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-18T15:36:09.301Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Pf (fresh repo or backend read failed)
+[2026-06-18T15:36:11.285Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:36:11.537Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:36:11.738Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:36:11.898Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:36:12.105Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"1ddddb6d","author":"mohamed1ismail"}
+[2026-06-18T15:36:12.402Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-06-18T15:36:12.422Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-06-18T15:36:12.422Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-06-18T15:36:12.621Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-18T15:36:13.342Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-18T15:36:13.737Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:36:13.738Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:36:13.742Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:36:13.743Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-06-18T15:36:13.743Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:36:14.087Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:36:14.106Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:36:14.108Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:36:14.744Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:38:09.301Z] INFO  [deactivate] Jolli Memory extension deactivating
+[2026-06-18T15:38:14.659Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"c:\\Users\\narut\\OneDrive\\Desktop\\WELL-HEALTH11222-main","extensionPath":"c:\\Users\\narut\\.antigravity-ide\\extensions\\jolli.jollimemory-vscode-0.99.3-universal"}
+[2026-06-18T15:38:15.234Z] INFO  [initialLoad] Loading all panels
+[2026-06-18T15:38:15.612Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:38:15.901Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:38:15.902Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:38:15.911Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:38:15.929Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-06-18T15:38:15.929Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-06-18T15:38:15.929Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-06-18T15:38:17.344Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Pf (fresh repo or backend read failed)
+[2026-06-18T15:38:18.213Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:38:18.543Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:38:18.984Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"1ddddb6d","author":"mohamed1ismail"}
+[2026-06-18T15:38:19.027Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\narut\OneDrive\Desktop\WELL-HEALTH11222-main
+[2026-06-18T15:38:19.218Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-06-18T15:38:19.712Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-06-18T15:38:19.743Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-06-18T15:38:19.743Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-06-18T15:38:20.024Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-18T15:38:21.124Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Wr (fresh repo or backend read failed)
+[2026-06-18T15:38:21.691Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:38:21.691Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:38:21.693Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-06-18T15:38:21.693Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:38:21.694Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:38:22.323Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:38:22.330Z] INFO  [Installer] Checking Jolli Memory status
+[2026-06-18T15:38:22.354Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
+[2026-06-18T15:38:22.712Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=true/true, cursor=true/true, copilot=false/true, copilotChat=true
